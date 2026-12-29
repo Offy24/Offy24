@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="212" viewBox="0 0 1200 212" role="img" aria-label="Founder overview cards">
+  <style>
+    .card-eye { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Consolas', Menlo, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; }
+    .card-title { font-family: 'Montserrat', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 22px; font-weight: 800; letter-spacing: -0.3px; }
+    .card-body { font-family: 'Rubik', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 500; }
+    .badge-txt { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Consolas', Menlo, monospace; font-size: 10.5px; font-weight: 600; }
+    .tag-txt { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Consolas', Menlo, monospace; font-size: 11px; font-weight: 600; }
+  </style>
+  
+  <g transform="translate(0, 0)">
+    <!-- Tactile 4px offset base inspired by Kombinu 3D surface discipline -->
+    <rect x="0.75" y="4" width="382.5" height="202" rx="16" fill="#091017"/>
+    <rect x="0.75" y="0.75" width="382.5" height="202" rx="16" fill="#0f1820" stroke="#213245" stroke-width="1.5"/>
+    <!-- Clean top color rule -->
+    <rect x="24" y="20" width="34" height="3.5" rx="1.75" fill="#1658b3"/>
+    <text x="24" y="44" class="card-eye" fill="#79adff">STARTUP ATUAL</text>
+
+    <rect x="260.8" y="22" width="99.2" height="24" rx="12" fill="#15232e" stroke="#253a4a" stroke-width="1"/>
+    <text x="310.4" y="38" text-anchor="middle" class="badge-txt" fill="#c4d8e8">kombinu.com</text>
+
+    <text x="24" y="82" class="card-title" fill="#ffffff">Kombinu</text>
+    <text x="24" y="110" class="card-body" fill="#b3c4d9">Pesquisa de materiais, trilhas organizadas</text>
+    <text x="24" y="132" class="card-body" fill="#b3c4d9">e simulados curtos com correção na hora.</text>
+
+    <rect x="24.0" y="154" width="67.6" height="26" rx="13" fill="#162535" stroke="#28415c" stroke-width="1"/><text x="57.8" y="171" text-anchor="middle" class="tag-txt" fill="#c7dcff">python</text><rect x="99.6" y="154" width="98.0" height="26" rx="13" fill="#162535" stroke="#28415c" stroke-width="1"/><text x="148.6" y="171" text-anchor="middle" class="tag-txt" fill="#c7dcff">typescript</text><rect x="205.6" y="154" width="67.6" height="26" rx="13" fill="#162535" stroke="#28415c" stroke-width="1"/><text x="239.4" y="171" text-anchor="middle" class="tag-txt" fill="#c7dcff">edtech</text>
+  </g>
+  <g transform="translate(408, 0)">
+    <!-- Tactile 4px offset base inspired by Kombinu 3D surface discipline -->
+    <rect x="0.75" y="4" width="382.5" height="202" rx="16" fill="#091017"/>
+    <rect x="0.75" y="0.75" width="382.5" height="202" rx="16" fill="#0f1820" stroke="#213245" stroke-width="1.5"/>
+    <!-- Clean top color rule -->
+    <rect x="24" y="20" width="34" height="3.5" rx="1.75" fill="#fed400"/>
+    <text x="24" y="44" class="card-eye" fill="#fed400">ACELERAÇÃO</text>
+
+    <rect x="253.6" y="22" width="106.4" height="24" rx="12" fill="#15232e" stroke="#253a4a" stroke-width="1"/>
+    <text x="306.8" y="38" text-anchor="middle" class="badge-txt" fill="#c4d8e8">jun–out 2026</text>
+
+    <text x="24" y="82" class="card-title" fill="#ffffff">Orange Corners Angola</text>
+    <text x="24" y="110" class="card-body" fill="#b3c4d9">Programa Ignition concluído em Luanda</text>
+    <text x="24" y="132" class="card-body" fill="#b3c4d9">com apresentação final no Demo Day.</text>
+
+    <rect x="24.0" y="154" width="113.2" height="26" rx="13" fill="#262109" stroke="#54460b" stroke-width="1"/><text x="80.6" y="171" text-anchor="middle" class="tag-txt" fill="#ffe174">ignition '26</text><rect x="145.2" y="154" width="82.8" height="26" rx="13" fill="#262109" stroke="#54460b" stroke-width="1"/><text x="186.6" y="171" text-anchor="middle" class="tag-txt" fill="#ffe174">demo day</text><rect x="236.0" y="154" width="67.6" height="26" rx="13" fill="#262109" stroke="#54460b" stroke-width="1"/><text x="269.8" y="171" text-anchor="middle" class="tag-txt" fill="#ffe174">luanda</text>
+  </g>
+  <g transform="translate(816, 0)">
+    <!-- Tactile 4px offset base inspired by Kombinu 3D surface discipline -->
+    <rect x="0.75" y="4" width="382.5" height="202" rx="16" fill="#091017"/>
+    <rect x="0.75" y="0.75" width="382.5" height="202" rx="16" fill="#0f1820" stroke="#213245" stroke-width="1.5"/>
+    <!-- Clean top color rule -->
+    <rect x="24" y="20" width="34" height="3.5" rx="1.75" fill="#4f90ff"/>
+    <text x="24" y="44" class="card-eye" fill="#88ceff">ENGENHARIA E PRODUTO</text>
+
+    <rect x="268.0" y="22" width="92.0" height="24" rx="12" fill="#15232e" stroke="#253a4a" stroke-width="1"/>
+    <text x="314.0" y="38" text-anchor="middle" class="badge-txt" fill="#c4d8e8">full-stack</text>
+
+    <text x="24" y="82" class="card-title" fill="#ffffff">Sistemas e Motion</text>
+    <text x="24" y="110" class="card-body" fill="#b3c4d9">Plataformas web, design tokens, fluxos</text>
+    <text x="24" y="132" class="card-body" fill="#b3c4d9">com IA e pipelines programáticos de vídeo.</text>
+
+    <rect x="24.0" y="154" width="60.0" height="26" rx="13" fill="#15232e" stroke="#253a4a" stroke-width="1"/><text x="54.0" y="171" text-anchor="middle" class="tag-txt" fill="#c4d8e8">react</text><rect x="92.0" y="154" width="67.6" height="26" rx="13" fill="#15232e" stroke="#253a4a" stroke-width="1"/><text x="125.8" y="171" text-anchor="middle" class="tag-txt" fill="#c4d8e8">ffmpeg</text><rect x="167.6" y="154" width="120.8" height="26" rx="13" fill="#15232e" stroke="#253a4a" stroke-width="1"/><text x="228.0" y="171" text-anchor="middle" class="tag-txt" fill="#c4d8e8">design tokens</text>
+  </g>
+</svg>
